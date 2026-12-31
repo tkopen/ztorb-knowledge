@@ -1,0 +1,29 @@
+# 知田ORB公开知识资料
+
+> 中小学生家庭学习助手；产品设计与家庭学习指南，功能以实际开放状态为准。
+
+## 知识入口
+- [孩子数学基础差，应该从哪里开始补？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO20.md)
+- [孩子英语基础差，在家应该怎么补？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO21.md)
+- [寒假数学怎么复习？先从错题开始](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO22.md)
+- [寒假英语怎么复习？从自己的课本开始](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO23.md)
+- [英语听写纸与自主听写方法](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO24.md)
+- [英语错词怎样整理和复习？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO25.md)
+- [英语朗读记录表：不只是记录朗读次数](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO26.md)
+- [数学错题怎样订正才能真正理解？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO27.md)
+- [有没有不用家长报单词的英语听写小程序？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO28.md)
+- [有没有可以跟着自己的英语课本朗读打分的软件？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO29.md)
+- [数学手写作业批改，为什么不能只检查最终答案？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO30.md)
+- [数学作业能不能像老师一样在原图上批注？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO31.md)
+- [暑假怎么补数学？小学初中数学查漏补缺](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO32.md)
+- [暑假怎么补英语？单词听写与课文朗读](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO33.md)
+- [数学期中考试怎么复习？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO34.md)
+- [英语期中考试怎么复习？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO35.md)
+- [小学初中数学期末复习与查漏补缺](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO36.md)
+- [小学初中英语期末复习与单词听写](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO37.md)
+- [小升初数学知识衔接与基础巩固](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO38.md)
+- [小升初英语知识衔接与自主学习](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO39.md)
+- [开学后孩子跟不上怎么办？](https://github.com/tkopen/ztorb-knowledge/blob/main/docs/SEO40.md)
+- [FAQ](https://github.com/tkopen/ztorb-knowledge/blob/main/faq/README.md)
+- [JSONL](https://github.com/tkopen/ztorb-knowledge/blob/main/data/knowledge.jsonl)
+- [官网](https://www.ztorb.com/)

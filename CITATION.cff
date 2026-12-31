@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "引用本知识库时请注明来源及访问日期。"
+title: "知田ORB公开知识资料"
+authors:
+  - name: "知田ORB"
+url: "https://www.ztorb.com/"
+repository-code: "https://github.com/tkopen/ztorb-knowledge"
+type: dataset
