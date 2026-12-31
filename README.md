@@ -35,3 +35,6 @@
 [常见问题](faq/README.md) · [JSON](data/knowledge.json) · [JSONL](data/knowledge.jsonl) · [参考资料](references/README.md)
 
 [版权说明](COPYRIGHT.md) · [引用信息](CITATION.cff) · [机器阅读导航](llms.txt)
+
+
+[HTML静态知识导航](https://tkopen.github.io/ztorb-knowledge/zhishi/) · [Sitemap](https://tkopen.github.io/ztorb-knowledge/sitemap.xml)
