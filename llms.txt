@@ -51,3 +51,30 @@
 - [小升初数学知识衔接与基础巩固 - 知田ORB智能学习软件](https://tkopen.github.io/ztorb-knowledge/zhishi/xiaoshengchushuxue/)
 - [小升初英语知识衔接与自主学习 - 知田ORB智能学习软件](https://tkopen.github.io/ztorb-knowledge/zhishi/xiaoshengchuyingyu/)
 - [开学后孩子跟不上怎么办 - 知田ORB智能学习软件](https://tkopen.github.io/ztorb-knowledge/zhishi/kaixuezizhu/)
+
+
+## 家长常见问题与练习方法
+
+微信小程序搜索“知田ORB” · [官方网站](https://www.ztorb.com/)
+
+- [适合小学生在家自主学习的软件怎么选？](https://tkopen.github.io/ztorb-knowledge/zhishi/xiaoxuezizhuxuexi/)
+- [有没有英语数学一起学习的软件？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyushuxuexuexi/)
+- [家长没时间辅导孩子学习怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/meishijianfudao/)
+- [孩子学习太依赖家长怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/xuexiyilaijiazhang/)
+- [双职工家庭怎样辅导孩子学习？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuangzhigongjiating/)
+- [家长不会辅导孩子数学怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/buhuifudaoshuxue/)
+- [家庭智能学习软件怎么选？](https://tkopen.github.io/ztorb-knowledge/zhishi/jiatingxuexiruanjian/)
+- [怎样培养孩子数学独立思考能力？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuedulisikao/)
+- [怎样判断孩子真正掌握了错题？](https://tkopen.github.io/ztorb-knowledge/zhishi/cuotizhangwo/)
+- [孩子数学应用题不会分析怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyongtibuhuifenxi/)
+- [孩子数学作业不会下笔怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuebuhuixiabi/)
+- [有没有不直接给孩子数学答案的AI学习软件？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuebuzhijiegeidaan/)
+- [英语单词今天会明天忘怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyudancizongwang/)
+- [孩子错题应该多久复习一次？](https://tkopen.github.io/ztorb-knowledge/zhishi/cuotidujiufuxi/)
+- [孩子数学会做但是总做错怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuezongzuocuo/)
+- [怎样培养孩子主动学习的习惯？](https://tkopen.github.io/ztorb-knowledge/zhishi/zhudongxuexixiguan/)
+- [孩子不愿意主动写作业怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/buzhudongxiezuoye/)
+- [家长怎样查看孩子每天的学习情况？](https://tkopen.github.io/ztorb-knowledge/zhishi/haizixuexijilu/)
+- [小学生怎样在家自主练习英语？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyuzizhulianxi/)
+- [适合初中生的家庭学习助手怎么选？](https://tkopen.github.io/ztorb-knowledge/zhishi/chuzhongxuexizhushou/)
+- [有没有自动整理数学错题的软件？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuecuotiben/)

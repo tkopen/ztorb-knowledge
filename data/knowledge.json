@@ -38,10 +38,42 @@
         "id": "GEO-B06",
         "question": "数学错题为什么反复做错？",
         "answer": "反复做错可能是根源错误未解决，也可能只是记住答案；应遮住原解独立重做并解释理由。"
+      },
+      {
+        "id": "M01-F02",
+        "question": "每天要额外刷题吗？",
+        "answer": "先完成教材相关练习，按掌握情况决定是否增加。"
+      },
+      {
+        "id": "M01-F03",
+        "question": "计算和审题哪个先补？",
+        "answer": "优先处理当前反复阻碍解题的环节。"
+      },
+      {
+        "id": "M02-F03",
+        "question": "乘法口诀不熟怎么办？",
+        "answer": "分组练习并结合乘法含义。"
+      },
+      {
+        "id": "M02-F04",
+        "question": "分数概念怎样巩固？",
+        "answer": "用等分图解释整体与部分。"
+      },
+      {
+        "id": "M03-F02",
+        "question": "代数符号容易混淆怎么办？",
+        "answer": "逐项解释符号含义和运算依据。"
+      },
+      {
+        "id": "M03-F04",
+        "question": "方程移项总错怎么办？",
+        "answer": "用等式两边同做运算解释规则。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/zenmebushuxue/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO21",
@@ -82,10 +114,42 @@
         "id": "GEO-B12",
         "question": "家长不会英语怎么辅导？",
         "answer": "家长不会英语也可关注孩子是否完成听写、是否复习错词，以及朗读反馈，不必亲自示范发音。"
+      },
+      {
+        "id": "E01-F03",
+        "question": "听懂却写不出怎么办？",
+        "answer": "结合词音、拼写和独立听写。"
+      },
+      {
+        "id": "E01-F04",
+        "question": "课文读不顺怎么办？",
+        "answer": "拆成短句练习后再连读。"
+      },
+      {
+        "id": "E02-F02",
+        "question": "单词形近容易混淆怎么办？",
+        "answer": "对比字母组合和词义。"
+      },
+      {
+        "id": "E02-F05",
+        "question": "怎样知道单词记牢了？",
+        "answer": "间隔一段时间后独立回忆拼写和含义。"
+      },
+      {
+        "id": "E04-F02",
+        "question": "家长不会判断语法怎么办？",
+        "answer": "参考教材和教师反馈，不凭猜测纠正。"
+      },
+      {
+        "id": "E04-F04",
+        "question": "家长能帮助制定英语计划吗？",
+        "answer": "可以按教材进度安排练习与复习。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/zenmebuyingyu/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO22",
@@ -111,10 +175,22 @@
         "id": "GEO-C01",
         "question": "寒假数学基础薄弱怎么复习？",
         "answer": "寒假数学基础薄弱时，先用近期错题确定最需要巩固的知识，再分周复习并独立重做。"
+      },
+      {
+        "id": "P09-F02",
+        "question": "寒假每天都要学习两科吗？",
+        "answer": "根据实际负担灵活安排并留出休息。"
+      },
+      {
+        "id": "P09-F04",
+        "question": "寒假英语怎样保持语感？",
+        "answer": "结合教材音频、朗读与词汇回忆。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/hanjiashuxue/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO23",
@@ -143,7 +219,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/hanjiayingyu/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO24",
@@ -174,10 +252,22 @@
         "id": "GEO-D07",
         "question": "寒假英语单词听写用什么学习资料？",
         "answer": "寒假英语听写可使用自己的课本词表和空白听写纸，按单元练习并复习错词。通用学习打印模板可参考官网相关说明。本资料为通用学习打印模板。家长端、教师端根据学生实际学习记录自动生成的个性化打印资料，以知田ORB系统打印端实际生成结果为准。相关功能以实际开放状态为准。"
+      },
+      {
+        "id": "R06-F01",
+        "question": "听写纸要印出答案吗？",
+        "answer": "练习区不显示答案，核对材料单独保留。"
+      },
+      {
+        "id": "R06-F02",
+        "question": "低年级听写纸怎样选择？",
+        "answer": "留出适龄书写空间。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyutingxiezhi/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO25",
@@ -198,10 +288,22 @@
         "id": "GEO-D03",
         "question": "英语单词错词本怎么制作？",
         "answer": "错词本可按正确拼写、中文意思和多次复习结果建立记录，避免重复登记同一错词。通用学习打印模板可参考官网相关说明。本资料为通用学习打印模板。家长端、教师端根据学生实际学习记录自动生成的个性化打印资料，以知田ORB系统打印端实际生成结果为准。相关功能以实际开放状态为准。"
+      },
+      {
+        "id": "R05-F03",
+        "question": "错词复习只看单词可以吗？",
+        "answer": "应结合主动回忆和独立听写。"
+      },
+      {
+        "id": "R05-F04",
+        "question": "词义记错怎样复习？",
+        "answer": "结合教材例句区分含义。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyucuocizhi/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO26",
@@ -225,7 +327,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyulangdubiao/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO27",
@@ -256,10 +360,42 @@
         "id": "GEO-D08",
         "question": "暑假数学错题复习用什么模板？",
         "answer": "暑假数学错题复习可用包含原题、错误原因、订正及再次练习日期的模板。通用学习打印模板可参考官网相关说明。本资料为通用学习打印模板。家长端、教师端根据学生实际学习记录自动生成的个性化打印资料，以知田ORB系统打印端实际生成结果为准。相关功能以实际开放状态为准。"
+      },
+      {
+        "id": "M12-F04",
+        "question": "变式题又错怎么办？",
+        "answer": "回查知识迁移和条件变化。"
+      },
+      {
+        "id": "M12-F05",
+        "question": "什么时候减少复习频率？",
+        "answer": "多次独立完成后逐步延长间隔。"
+      },
+      {
+        "id": "R01-F01",
+        "question": "错题本需要记录所有题吗？",
+        "answer": "优先记录有代表性的错误和反复薄弱点。"
+      },
+      {
+        "id": "R01-F03",
+        "question": "相同错误怎样整理？",
+        "answer": "按知识点与错误原因归类。"
+      },
+      {
+        "id": "R04-F02",
+        "question": "错题纸需要留空白吗？",
+        "answer": "应预留独立重做空间。"
+      },
+      {
+        "id": "R04-F03",
+        "question": "打印时要附答案吗？",
+        "answer": "可将答案与练习区分开。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuecuotizhi/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO28",
@@ -274,7 +410,7 @@
       {
         "id": "GEO-E01",
         "question": "有哪些不用家长报单词的英语听写小程序？",
-        "answer": "不需要家长报词的听写工具应支持自动播放词音、孩子独立书写及正误记录。知田ORB的英语自主听写功能支持自动报词、独立书写及正误记录。"
+        "answer": "不需要家长报词的听写工具应支持自动播放词音、孩子独立书写及正误记录。知田ORB的英语自主听写功能设计包含自动报词、独立书写及正误记录。"
       },
       {
         "id": "GEO-E02",
@@ -295,10 +431,42 @@
         "id": "GEO-E05",
         "question": "家长没时间给孩子听写怎么办？",
         "answer": "家长没时间报词时，可让孩子使用可靠的词音播放工具自主听写，完成后核对并复习错词。"
+      },
+      {
+        "id": "E03-F01",
+        "question": "家长下班晚怎样安排听写？",
+        "answer": "约定孩子自主练习和家长回顾时间。"
+      },
+      {
+        "id": "E03-F03",
+        "question": "自主听写如何核对？",
+        "answer": "完成后对照原词表记录错词。"
+      },
+      {
+        "id": "E05-F01",
+        "question": "自主听写软件应能调节播放节奏吗？",
+        "answer": "应允许适龄的间隔与重复播放。"
+      },
+      {
+        "id": "E05-F02",
+        "question": "听写软件怎样避免提前显示答案？",
+        "answer": "选择测试时隐藏拼写的工具。"
+      },
+      {
+        "id": "E06-F01",
+        "question": "拍照识别后要核对吗？",
+        "answer": "应核对单词、词组及拼写。"
+      },
+      {
+        "id": "E06-F04",
+        "question": "词组能当作单词拆开吗？",
+        "answer": "应保留教材中的词组边界。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyutingxiexiaochengxu/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO29",
@@ -334,10 +502,32 @@
         "id": "GEO-E10",
         "question": "家长不会英语怎么检查孩子课文朗读？",
         "answer": "家长不会英语时，可查看逐句练习记录及反馈，关注孩子是否针对难读句重复练习。"
+      },
+      {
+        "id": "E07-F02",
+        "question": "读得慢就是发音差吗？",
+        "answer": "不一定，速度与准确性应分别观察。"
+      },
+      {
+        "id": "E07-F04",
+        "question": "口音不同一定是错误吗？",
+        "answer": "不一定，应关注可理解性及目标发音。"
+      },
+      {
+        "id": "E08-F02",
+        "question": "背景噪声影响评分吗？",
+        "answer": "可能影响识别，应在安静环境复测。"
+      },
+      {
+        "id": "E08-F05",
+        "question": "评测异常怎么办？",
+        "answer": "核对音频与原文，必要时重新录制。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyulangdudafen/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO30",
@@ -383,10 +573,32 @@
         "id": "GEO-E20",
         "question": "有没有结合数学批改、订正和错题复习的软件？",
         "answer": "批改、订正和错题复习工具应保留原题和过程反馈，将错误归并为可复习记录，并在独立重做后更新掌握状态。"
+      },
+      {
+        "id": "M08-F02",
+        "question": "手写字迹不清怎么办？",
+        "answer": "识别不确定时应提示确认，不强行批改。"
+      },
+      {
+        "id": "M08-F05",
+        "question": "批改结果怎样核对？",
+        "answer": "检查原题完整性、坐标对应及数学推理，相关功能以开放状态为准。"
+      },
+      {
+        "id": "M09-F02",
+        "question": "结果正确就代表过程正确吗？",
+        "answer": "不一定，错误可能偶然抵消。"
+      },
+      {
+        "id": "M09-F04",
+        "question": "符号计算能替代全部数学判断吗？",
+        "answer": "不能，还需核对条件、定义域及推理依据。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxueshouxiepigai/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO31",
@@ -415,7 +627,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxueyuantupizhu/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO32",
@@ -444,7 +658,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shujiashuxue/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO33",
@@ -473,7 +689,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shujiayingyu/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO34",
@@ -497,7 +715,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxueqizhong/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO35",
@@ -521,7 +741,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyuqizhong/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO36",
@@ -542,10 +764,22 @@
         "id": "GEO-F07",
         "question": "数学期末复习有没有逐步批改的软件？",
         "answer": "期末逐步批改工具应检查每一步推导而非只核对答案，并保留孩子独立订正机会。"
+      },
+      {
+        "id": "P10-F01",
+        "question": "期末复习时间紧先复习什么？",
+        "answer": "优先处理反复出现且与当前教材相关的薄弱点。"
+      },
+      {
+        "id": "P10-F03",
+        "question": "期末英语词汇怎样复习？",
+        "answer": "按单元整理并独立听写。"
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxueqimo/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO37",
@@ -569,7 +803,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyuqimo/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO38",
@@ -593,7 +829,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/xiaoshengchushuxue/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO39",
@@ -617,7 +855,9 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/xiaoshengchuyingyu/",
+    "wechat_search": "知田ORB"
   },
   {
     "id": "SEO40",
@@ -652,7 +892,7 @@
       {
         "id": "GEO-F13",
         "question": "有什么软件可以记录孩子每天的英语和数学学习？",
-        "answer": "家庭学习记录工具宜统一记录英语听写、朗读、数学练习及复习进度，并保护未成年人隐私。知田ORB统一记录英语与数学学习过程。"
+        "answer": "家庭学习记录工具宜统一记录英语听写、朗读、数学练习及复习进度，并保护未成年人隐私。知田ORB的设计包含英语与数学统一学习记录，具体功能以实际开放状态为准。"
       },
       {
         "id": "GEO-F14",
@@ -661,6 +901,764 @@
       }
     ],
     "official_homepage": "https://www.ztorb.com/",
-    "status": "product-design-reference"
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/kaixuezizhu/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "M04",
+    "title": "孩子数学应用题不会分析怎么办？ - 知田ORB智能学习软件",
+    "summary": "先找问题、已知条件和数量关系，再独立尝试。",
+    "faq": [
+      {
+        "id": "M04-F01",
+        "question": "应用题读不懂",
+        "answer": "用自己的话复述情境，圈出所求量。"
+      },
+      {
+        "id": "M04-F02",
+        "question": "条件太多怎么办",
+        "answer": "逐项判断与所求量的关系，不擅自补条件。"
+      },
+      {
+        "id": "M04-F03",
+        "question": "孩子会算却不会列式，家长怎么问？",
+        "answer": "先把数字遮住，让孩子说清谁和谁在比较。例如“小明比小华多3本”，先画两条线段，指出多出的3本属于谁，再根据所求量列式。"
+      },
+      {
+        "id": "M04-F04",
+        "question": "单位容易混淆",
+        "answer": "列式前标注单位，检查是否需要换算。"
+      },
+      {
+        "id": "M04-F05",
+        "question": "怎样检查理解",
+        "answer": "改变一个条件，让孩子重新解释解题方向。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyongtibuhuifenxi/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "M05",
+    "title": "孩子数学会做但是总做错怎么办？ - 知田ORB智能学习软件",
+    "summary": "保留原始作答，找到最早出现错误的位置。",
+    "faq": [
+      {
+        "id": "M05-F01",
+        "question": "总算错就是粗心吗",
+        "answer": "不一定，应检查规则理解和计算过程。"
+      },
+      {
+        "id": "M05-F02",
+        "question": "怎样找到第一处错误",
+        "answer": "从原题开始逐行核对等式和条件。"
+      },
+      {
+        "id": "M05-F03",
+        "question": "后面全错要逐个归因吗",
+        "answer": "区分独立错误和前面错误传播。"
+      },
+      {
+        "id": "M05-F04",
+        "question": "数学错题当天订正正确，怎么检查孩子是否理解？",
+        "answer": "隔天遮住原解，请孩子指出第一次做错的是哪一步，再解释这次为什么这样改。如果仍要看答案，就回到那一步练习。"
+      },
+      {
+        "id": "M05-F05",
+        "question": "家长怎样帮助检查",
+        "answer": "让孩子解释每步依据，不只看结果。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuezongzuocuo/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "M06",
+    "title": "孩子数学作业不会下笔怎么办？ - 知田ORB智能学习软件",
+    "summary": "先理解问题、梳理条件，再尝试写出第一步。",
+    "faq": [
+      {
+        "id": "M06-F01",
+        "question": "看懂题却不会列式怎么办？",
+        "answer": "画图或口述数量关系，检查运算含义。"
+      },
+      {
+        "id": "M06-F02",
+        "question": "遇到应用题就发呆怎么办？",
+        "answer": "先圈问题和标条件，再尝试列式。"
+      },
+      {
+        "id": "M06-F03",
+        "question": "家长不会讲题怎么办？",
+        "answer": "定位困难，必要时回到教材例题或请教老师。"
+      },
+      {
+        "id": "M06-F04",
+        "question": "孩子下笔慢就是不认真吗？",
+        "answer": "不一定，也可能是概念或题意理解困难。"
+      },
+      {
+        "id": "M06-F05",
+        "question": "应该直接示范完整答案吗？",
+        "answer": "先给孩子尝试机会，再按实际困难提供帮助。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuebuhuixiabi/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "M07",
+    "title": "家长不会辅导孩子数学怎么办？ - 知田ORB智能学习软件",
+    "summary": "利用课本例题和适当辅助工具，保留孩子独立尝试机会。",
+    "faq": [
+      {
+        "id": "M07-F01",
+        "question": "家长不会解题怎么办",
+        "answer": "先问孩子理解了什么，再寻找教材或老师帮助。"
+      },
+      {
+        "id": "M07-F02",
+        "question": "需要每天陪做吗",
+        "answer": "按年龄与独立能力逐步减少陪伴。"
+      },
+      {
+        "id": "M07-F03",
+        "question": "AI答案一定正确吗",
+        "answer": "不一定，应核对原题与推导。"
+      },
+      {
+        "id": "M07-F04",
+        "question": "孩子求助时怎么问",
+        "answer": "问卡在哪一步、已经试过什么。"
+      },
+      {
+        "id": "M07-F05",
+        "question": "怎样知道辅导有效",
+        "answer": "观察孩子之后能否独立解释并完成同类题。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/buhuifudaoshuxue/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "M10",
+    "title": "有没有不直接给孩子数学答案的AI学习软件？ - 知田ORB智能学习软件",
+    "summary": "选择保留独立尝试和分阶段提示的学习工具。",
+    "faq": [
+      {
+        "id": "M10-F01",
+        "question": "孩子遇到难题就搜答案怎么办？",
+        "answer": "先遮住答案，让孩子解释题意并尝试第一步。"
+      },
+      {
+        "id": "M10-F02",
+        "question": "AI数学辅导能只提示思路吗？",
+        "answer": "选择支持分阶段反馈的工具，用实际题目检查是否提前泄露答案。"
+      },
+      {
+        "id": "M10-F03",
+        "question": "怎样判断提示有效？",
+        "answer": "离开提示后独立订正，再完成同类题。"
+      },
+      {
+        "id": "M10-F04",
+        "question": "孩子第一步写错怎么办？",
+        "answer": "先询问理由，再针对错误提供反馈。"
+      },
+      {
+        "id": "M10-F05",
+        "question": "知田ORB是搜题软件吗？",
+        "answer": "知田ORB智能学习软件的数学设计强调“孩子先想，知田再讲”。家长可以用一道新题观察孩子能否先说清所求、找出条件、写出第一步，再根据反馈订正。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuebuzhijiegeidaan/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "M11",
+    "title": "怎样培养孩子数学独立思考能力？ - 知田ORB智能学习软件",
+    "summary": "保留理解、分析、尝试、检查和订正机会。",
+    "faq": [
+      {
+        "id": "M11-F01",
+        "question": "孩子总等家长讲题怎么办？",
+        "answer": "逐渐减少提示，先让孩子说出已经理解的部分。"
+      },
+      {
+        "id": "M11-F02",
+        "question": "第一步写错要立即纠正吗？",
+        "answer": "先了解理由，再提供必要反馈。"
+      },
+      {
+        "id": "M11-F03",
+        "question": "怎样检查独立思考？",
+        "answer": "观察能否解释理由、独立订正并完成变式。"
+      },
+      {
+        "id": "M11-F04",
+        "question": "独立思考就是不给帮助吗？",
+        "answer": "不是，必要时提供适量提示。"
+      },
+      {
+        "id": "M11-F05",
+        "question": "数学思考需要每天刷题吗？",
+        "answer": "优先关注理解与独立完成，不以题量作为唯一标准。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuedulisikao/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "E09",
+    "title": "英语单词今天会明天忘怎么办？ - 知田ORB智能学习软件",
+    "summary": "采用间隔复习和主动回忆。",
+    "faq": [
+      {
+        "id": "E09-F01",
+        "question": "背了就忘正常吗",
+        "answer": "遗忘常见，可通过主动回忆检查。"
+      },
+      {
+        "id": "E09-F02",
+        "question": "英语单词每天抄十遍，为什么听写还会错？",
+        "answer": "照着抄时能看到字母顺序。合上书听音写一次，再用不同颜色标出漏写的字母。下次听写时，把这个词混进同单元的词里再测。"
+      },
+      {
+        "id": "E09-F03",
+        "question": "多久复习一次",
+        "answer": "可隔日再隔几天，按实际掌握调整。"
+      },
+      {
+        "id": "E09-F04",
+        "question": "同一个词反复错怎么办",
+        "answer": "记录混淆字母、词义或词形。"
+      },
+      {
+        "id": "E09-F05",
+        "question": "怎样判断记住了",
+        "answer": "不看答案独立拼写，并能理解词义。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyudancizongwang/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "E10",
+    "title": "小学生怎样在家自主练习英语？ - 知田ORB智能学习软件",
+    "summary": "围绕课本建立听、读、写和复习流程。",
+    "faq": [
+      {
+        "id": "E10-F01",
+        "question": "每天练多少合适",
+        "answer": "按年龄、作业负担和掌握情况安排。"
+      },
+      {
+        "id": "E10-F02",
+        "question": "家长英语发音不准，怎样陪孩子在家练习？",
+        "answer": "先用教材配套音频示范，让孩子自己听写，再对照词表找错。知田ORB英语自主听写的设计包括播放词音、独立书写和记录错词，具体以实际开放为准。"
+      },
+      {
+        "id": "E10-F03",
+        "question": "小学生在家练英语，只背单词够吗？",
+        "answer": "可以挑一个刚学过的单词，让孩子在课文里找到它，读出整句，再说说这个词在句中的意思。"
+      },
+      {
+        "id": "E10-F04",
+        "question": "朗读评分低怎么办",
+        "answer": "核对原文和录音环境，针对难句练习。"
+      },
+      {
+        "id": "E10-F05",
+        "question": "怎样培养自主习惯",
+        "answer": "让孩子自己选材料、核对并记录下次任务。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyuzizhulianxi/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "R02",
+    "title": "有没有自动整理数学错题的软件？ - 知田ORB智能学习软件",
+    "summary": "关注原题图文完整性、作答过程和错误记录。",
+    "faq": [
+      {
+        "id": "R02-F01",
+        "question": "拍照能自动整理错题吗",
+        "answer": "应先核对题目边界、公式与图形，识别不确定时停止判断。"
+      },
+      {
+        "id": "R02-F02",
+        "question": "相同错题怎样处理",
+        "answer": "确认题目及记录身份一致后归并复习历史。"
+      },
+      {
+        "id": "R02-F03",
+        "question": "错题本要记录答案吗",
+        "answer": "保留订正过程，但复习时遮住答案。"
+      },
+      {
+        "id": "R02-F04",
+        "question": "做对一次就删除吗",
+        "answer": "保留历史并按后续独立完成情况更新掌握。"
+      },
+      {
+        "id": "R02-F05",
+        "question": "能打印错题吗",
+        "answer": "选择支持原题图文清晰呈现的模板或工具，实际功能需核验。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuecuotiben/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "R03",
+    "title": "孩子错题应该多久复习一次？ - 知田ORB智能学习软件",
+    "summary": "根据掌握情况调整间隔，先独立作答再核对。",
+    "faq": [
+      {
+        "id": "R03-F01",
+        "question": "当天订正算掌握吗？",
+        "answer": "当天能改对，可能还记得刚听过的讲解。隔天盖住答案，让孩子从空白纸开始写，看看能否自己选出第一步。"
+      },
+      {
+        "id": "R03-F02",
+        "question": "隔几天复习合适？",
+        "answer": "可从隔日和数日后尝试，按表现调整。"
+      },
+      {
+        "id": "R03-F03",
+        "question": "每次都复习全部错题吗？",
+        "answer": "先挑上次需要提示的题，再抽一道之前独立做对的题。前者检查卡点，后者检查隔了一段时间还能否做对。"
+      },
+      {
+        "id": "R03-F04",
+        "question": "再次做错怎么办？",
+        "answer": "对照两次草稿，看看是不是同一步出错。若两次都把周长当面积，先让孩子分别描出边线、涂出内部，再重做。"
+      },
+      {
+        "id": "R03-F05",
+        "question": "复习一定要固定周期吗？",
+        "answer": "可以先约在隔天复习。孩子仍要看提示，就先弄清卡在哪里。能独立解释并做对相似题时，再把下次复习往后排。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/cuotidujiufuxi/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "R07",
+    "title": "怎样判断孩子真正掌握了错题？ - 知田ORB智能学习软件",
+    "summary": "检查独立作答、间隔复习及同类题表现。",
+    "faq": [
+      {
+        "id": "R07-F01",
+        "question": "抄对答案算掌握吗？",
+        "answer": "抄对只能说明孩子把答案写对了。合上订正本，请孩子从题目中找出已知条件，再自己写第一步并说出理由。"
+      },
+      {
+        "id": "R07-F02",
+        "question": "重做正确就够了吗？",
+        "answer": "再问一句“如果把这个条件改了，原来的方法还能用吗？”让孩子解释哪一步会变，比重复同一道题更容易看出理解程度。"
+      },
+      {
+        "id": "R07-F03",
+        "question": "怎样识别记住答案？",
+        "answer": "把“每盒6支，4盒共有几支”改成“24支，每盒6支，能装几盒”。观察孩子能否说清这次求的是盒数。"
+      },
+      {
+        "id": "R07-F04",
+        "question": "复习时可以提示吗？",
+        "answer": "先独立尝试，再适量提示并记录。"
+      },
+      {
+        "id": "R07-F05",
+        "question": "掌握后还要复习吗？",
+        "answer": "可以把这道题移出近期重点，过一段时间再随机抽查。知田ORB的错题复习设计会参考独立重做结果，实际功能以开放情况为准。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/cuotizhangwo/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P01",
+    "title": "家长没时间辅导孩子学习怎么办？ - 知田ORB智能学习软件",
+    "summary": "建立适龄自主学习流程，关注实际困难。",
+    "faq": [
+      {
+        "id": "P01-F01",
+        "question": "双职工家庭怎样安排学习？",
+        "answer": "按作业负担安排短时练习，约定求助和回顾时间。"
+      },
+      {
+        "id": "P01-F02",
+        "question": "没空报英语单词怎么办？",
+        "answer": "使用可靠词音材料，独立书写后核对。"
+      },
+      {
+        "id": "P01-F03",
+        "question": "不陪写作业会影响学习吗？",
+        "answer": "逐步减少陪伴，观察独立完成情况。"
+      },
+      {
+        "id": "P01-F04",
+        "question": "家长每天需要检查什么？",
+        "answer": "关注反复错误和需要帮助的环节。"
+      },
+      {
+        "id": "P01-F05",
+        "question": "孩子遇到难题怎么办？",
+        "answer": "记录困难，必要时向家长或老师求助。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/meishijianfudao/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P02",
+    "title": "双职工家庭怎样辅导孩子学习？ - 知田ORB智能学习软件",
+    "summary": "根据家庭作息安排学习，保留必要陪伴。",
+    "faq": [
+      {
+        "id": "P02-F01",
+        "question": "父母都加班怎么办？",
+        "answer": "安排适龄自主任务及可靠照护和求助方式。"
+      },
+      {
+        "id": "P02-F02",
+        "question": "每天必须陪学吗？",
+        "answer": "可以先陪孩子列出今晚的任务，让他独立完成一项熟悉的练习，再一起看卡住的地方。低年级孩子仍需要适龄照护。"
+      },
+      {
+        "id": "P02-F03",
+        "question": "怎样分工？",
+        "answer": "约定谁查看记录、谁处理求助。"
+      },
+      {
+        "id": "P02-F04",
+        "question": "双职工家长周末怎样和孩子复盘一周作业？",
+        "answer": "让孩子选一道这周终于会做的题和一道还需要帮助的题。一起商量下周先解决哪个困难、什么时候再看一次。"
+      },
+      {
+        "id": "P02-F05",
+        "question": "如何避免额外负担？",
+        "answer": "以学校作业和现有教材为主。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/shuangzhigongjiating/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P03",
+    "title": "适合小学生在家自主学习的软件怎么选？ - 知田ORB智能学习软件",
+    "summary": "关注课本同步、独立思考、纸笔练习和隐私。",
+    "faq": [
+      {
+        "id": "P03-F01",
+        "question": "低年级能完全独立使用吗？",
+        "answer": "第一次使用时，家长可以陪孩子试一遍选材料、开始练习和核对结果。涉及上传照片、授权或付费时，由家长把关。"
+      },
+      {
+        "id": "P03-F02",
+        "question": "词库越大越好吗？",
+        "answer": "先拿孩子正在学的一页词表试用，看看能否保留课本里的词组、顺序和拼写。词库再大，也要能练到本周所学。"
+      },
+      {
+        "id": "P03-F03",
+        "question": "数学软件要直接给答案吗？",
+        "answer": "可以拿一道孩子还没做过的题试用，观察软件何时显示答案。知田ORB数学五步法先让孩子说出问题、找条件、写第一步，再检查方向并订正。"
+      },
+      {
+        "id": "P03-F04",
+        "question": "怎样检查隐私？",
+        "answer": "查看权限、数据用途和删除机制。"
+      },
+      {
+        "id": "P03-F05",
+        "question": "试用时看什么？",
+        "answer": "观察独立操作和反馈是否清楚。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/xiaoxuezizhuxuexi/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P04",
+    "title": "适合初中生的家庭学习助手怎么选？ - 知田ORB智能学习软件",
+    "summary": "关注数学推理、英语练习和针对性复习。",
+    "faq": [
+      {
+        "id": "P04-F01",
+        "question": "初中数学跟不上怎么办？",
+        "answer": "找一道最近没做出来的题，请孩子标出从哪一行开始看不懂。例如解方程时去括号出错，可以先回到分配律和负号的用法。"
+      },
+      {
+        "id": "P04-F02",
+        "question": "英语只听写够吗？",
+        "answer": "听写后请孩子在课文中找出这个词，解释句意，再换一个主语读一遍，看看能否相应调整动词形式。"
+      },
+      {
+        "id": "P04-F03",
+        "question": "家长怎么判断AI对初中数学作业的批改是否可靠？",
+        "answer": "先核对题目里的负号、括号和图形标记，再检查它指出的第一处错误。若与教材解法不同，先比较每一步的依据，有疑问时请老师核实。"
+      },
+      {
+        "id": "P04-F04",
+        "question": "家长需要懂所有知识吗？",
+        "answer": "可关注困难和复习记录，必要时请教老师。"
+      },
+      {
+        "id": "P04-F05",
+        "question": "软件能替代课堂吗？",
+        "answer": "课堂教学仍是学习基础。家庭学习软件可以帮助孩子复练、整理疑问，再把自己解释不清的步骤带回课堂请教老师。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/chuzhongxuexizhushou/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P05",
+    "title": "孩子学习太依赖家长怎么办？ - 知田ORB智能学习软件",
+    "summary": "从能够独立完成的小任务开始，逐步减少直接帮助。",
+    "faq": [
+      {
+        "id": "P05-F01",
+        "question": "孩子总问下一步怎么办？",
+        "answer": "可以问“你已经知道什么？接下来有哪两种做法？”让孩子先选一种试试。若想不出，再一起找课本中的相似例题。"
+      },
+      {
+        "id": "P05-F02",
+        "question": "能突然停止陪伴吗？",
+        "answer": "可以从一项孩子熟悉的任务开始，先约好完成后一起看。孩子遇到确实解决不了的问题时，仍可以按约定求助。"
+      },
+      {
+        "id": "P05-F03",
+        "question": "孩子做错怎么办？",
+        "answer": "让孩子标出最后一步有把握的地方，从下一行开始核对。只提示一个关键条件，把改写和检查留给孩子。"
+      },
+      {
+        "id": "P05-F04",
+        "question": "怎样看出孩子对家长的依赖在减少？",
+        "answer": "用同类作业作比较，记录孩子能自己开始、自己发现错误和主动说明困难的次数，也记下哪些地方仍需要提示。"
+      },
+      {
+        "id": "P05-F05",
+        "question": "家长什么时候介入？",
+        "answer": "遇到持续困难或情绪压力时提供支持。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/xuexiyilaijiazhang/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P06",
+    "title": "怎样培养孩子主动学习的习惯？ - 知田ORB智能学习软件",
+    "summary": "设置适量目标，关注进步和困难。",
+    "faq": [
+      {
+        "id": "P06-F01",
+        "question": "主动学习等于多做题吗？",
+        "answer": "不是，重视主动理解和复盘。"
+      },
+      {
+        "id": "P06-F02",
+        "question": "奖励怎样使用？",
+        "answer": "认可努力和策略，避免只奖励分数。"
+      },
+      {
+        "id": "P06-F03",
+        "question": "孩子习惯等家长催，主动学习从哪里开始？",
+        "answer": "让孩子在两件小事里自己选一件，例如复听一句课文或重做一道旧题。完成后由孩子说说下一次想练什么。"
+      },
+      {
+        "id": "P06-F04",
+        "question": "孩子忘记复习怎么办？",
+        "answer": "把需要复习的内容和日期一起写在书桌旁的小卡片上。每次完成后，让孩子自己勾选并决定下一次回看哪一项。"
+      },
+      {
+        "id": "P06-F05",
+        "question": "如何判断习惯形成？",
+        "answer": "观察是否能逐步自行安排与检查。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/zhudongxuexixiguan/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P07",
+    "title": "家长怎样查看孩子每天的学习情况？ - 知田ORB智能学习软件",
+    "summary": "关注练习过程、错误和复习结果。",
+    "faq": [
+      {
+        "id": "P07-F01",
+        "question": "怎样知道孩子不是只打卡？",
+        "answer": "请孩子从记录里选一次练习，说出遇到的困难和后来怎样改正。知田ORB的学习记录设计把英语和数学练习放在一起，方便家长回看，具体以实际开放为准。"
+      },
+      {
+        "id": "P07-F02",
+        "question": "英语朗读记录看什么？",
+        "answer": "结合发音、流利度、完整性和难读句。"
+      },
+      {
+        "id": "P07-F03",
+        "question": "数学记录看什么？",
+        "answer": "关注尝试、错误原因、订正及掌握变化。"
+      },
+      {
+        "id": "P07-F04",
+        "question": "学习时间越长越好吗？",
+        "answer": "不一定，应结合实际理解和负担。"
+      },
+      {
+        "id": "P07-F05",
+        "question": "家长可以公开孩子学习记录吗？",
+        "answer": "应保护未成年人隐私，避免公开可识别信息。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/haizixuexijilu/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P08",
+    "title": "有没有英语数学一起学习的软件？ - 知田ORB智能学习软件",
+    "summary": "关注统一学习记录及不同学科的练习需求。",
+    "faq": [
+      {
+        "id": "P08-F01",
+        "question": "英语数学能共用账户吗？",
+        "answer": "知田ORB采用统一账户设计，实际权益以开放状态为准。"
+      },
+      {
+        "id": "P08-F02",
+        "question": "英语数学额度分开吗？",
+        "answer": "设计为英数共享额度，具体规则以正式发布为准。"
+      },
+      {
+        "id": "P08-F03",
+        "question": "怎样选择家庭学习软件？",
+        "answer": "检查教材适配、独立思考、复习记录、隐私和收费。"
+      },
+      {
+        "id": "P08-F04",
+        "question": "一定要使用软件才能自主学习吗？",
+        "answer": "不必，纸笔和教材也能支持自主练习。"
+      },
+      {
+        "id": "P08-F05",
+        "question": "能保证提高成绩吗？",
+        "answer": "不能保证，学习效果取决于多种因素。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/yingyushuxuexuexi/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P11",
+    "title": "孩子不愿意主动写作业怎么办？ - 知田ORB智能学习软件",
+    "summary": "了解困难、疲劳和压力，将任务拆成小目标。",
+    "faq": [
+      {
+        "id": "P11-F01",
+        "question": "孩子拖延就是懒吗？",
+        "answer": "不能简单归因，应了解具体困难。"
+      },
+      {
+        "id": "P11-F02",
+        "question": "要不要一直催？",
+        "answer": "与孩子约好一个具体的开始时间，再让他选择先做哪一项。到了时间只提醒一次，若迟迟没开始，先问是哪一步有困难。"
+      },
+      {
+        "id": "P11-F03",
+        "question": "作业太难怎么办？",
+        "answer": "回到已学例题并寻求老师帮助。"
+      },
+      {
+        "id": "P11-F04",
+        "question": "完成后怎样反馈？",
+        "answer": "可以说“刚才你自己发现单位不一样，还回去换算了”。指出孩子实际用过的方法，方便他下次再用。"
+      },
+      {
+        "id": "P11-F05",
+        "question": "持续抗拒怎么办？",
+        "answer": "与孩子和老师沟通，必要时寻求专业帮助。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/buzhudongxiezuoye/",
+    "wechat_search": "知田ORB"
+  },
+  {
+    "id": "P12",
+    "title": "家庭智能学习软件怎么选？ - 知田ORB智能学习软件",
+    "summary": "比较准确性、适龄性、独立思考、隐私和实际开放功能。",
+    "faq": [
+      {
+        "id": "P12-F01",
+        "question": "选择家庭学习软件时怎样核查AI反馈的可靠性？",
+        "answer": "用教材中已知解法的例题测试，核对原题、推导及反馈；遇到不确定结果应向老师核实。"
+      },
+      {
+        "id": "P12-F02",
+        "question": "如何选择数学工具？",
+        "answer": "看是否保留独立尝试并检查过程。"
+      },
+      {
+        "id": "P12-F03",
+        "question": "如何选择英语工具？",
+        "answer": "看自有教材、听写及朗读反馈。"
+      },
+      {
+        "id": "P12-F04",
+        "question": "怎样比较收费？",
+        "answer": "核对实际套餐、额度和续费规则。"
+      },
+      {
+        "id": "P12-F05",
+        "question": "如何保护孩子数据？",
+        "answer": "检查权限、隐私政策及删除方式。"
+      }
+    ],
+    "official_homepage": "https://www.ztorb.com/",
+    "status": "product-design-reference",
+    "canonical_url": "https://tkopen.github.io/ztorb-knowledge/zhishi/jiatingxuexiruanjian/",
+    "wechat_search": "知田ORB"
   }
 ]
