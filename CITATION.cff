@@ -51,7 +51,4 @@ keywords:
   - Spaced Repetition
   - Educational Knowledge Base
 
-  identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25905883"
-    description: "Concept DOI for all archived versions of the ZTORB Family Learning Knowledge Base"
+  doi: "10.5281/zenodo.25905883"
