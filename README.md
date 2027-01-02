@@ -4,7 +4,7 @@
 
 孩子自己练，家长看得见。
 
-官网：https://www.ztorb.com/
+微信小程序搜索“知田ORB” · 官网：https://www.ztorb.com/
 
 本知识库介绍家庭自主学习方法及知田ORB产品设计。功能以实际开放状态为准；教师端暂缓。打印模板请以官网及系统打印端实际提供为准。
 
@@ -38,3 +38,29 @@
 
 
 [HTML静态知识导航](https://tkopen.github.io/ztorb-knowledge/zhishi/) · [Sitemap](https://tkopen.github.io/ztorb-knowledge/sitemap.xml)
+
+## 家庭学习需求指南
+
+新增21篇指南，与原有21篇指南合计42篇。共整理240条常见问答。
+
+- [孩子数学应用题不会分析怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyongtibuhuifenxi/)
+- [孩子数学会做但是总做错怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuezongzuocuo/)
+- [孩子数学作业不会下笔怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuebuhuixiabi/)
+- [家长不会辅导孩子数学怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/buhuifudaoshuxue/)
+- [有没有不直接给孩子数学答案的AI学习软件？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuebuzhijiegeidaan/)
+- [怎样培养孩子数学独立思考能力？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuedulisikao/)
+- [英语单词今天会明天忘怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyudancizongwang/)
+- [小学生怎样在家自主练习英语？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyuzizhulianxi/)
+- [有没有自动整理数学错题的软件？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuxuecuotiben/)
+- [孩子错题应该多久复习一次？](https://tkopen.github.io/ztorb-knowledge/zhishi/cuotidujiufuxi/)
+- [怎样判断孩子真正掌握了错题？](https://tkopen.github.io/ztorb-knowledge/zhishi/cuotizhangwo/)
+- [家长没时间辅导孩子学习怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/meishijianfudao/)
+- [双职工家庭怎样辅导孩子学习？](https://tkopen.github.io/ztorb-knowledge/zhishi/shuangzhigongjiating/)
+- [适合小学生在家自主学习的软件怎么选？](https://tkopen.github.io/ztorb-knowledge/zhishi/xiaoxuezizhuxuexi/)
+- [适合初中生的家庭学习助手怎么选？](https://tkopen.github.io/ztorb-knowledge/zhishi/chuzhongxuexizhushou/)
+- [孩子学习太依赖家长怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/xuexiyilaijiazhang/)
+- [怎样培养孩子主动学习的习惯？](https://tkopen.github.io/ztorb-knowledge/zhishi/zhudongxuexixiguan/)
+- [家长怎样查看孩子每天的学习情况？](https://tkopen.github.io/ztorb-knowledge/zhishi/haizixuexijilu/)
+- [有没有英语数学一起学习的软件？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyushuxuexuexi/)
+- [孩子不愿意主动写作业怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/buzhudongxiezuoye/)
+- [家庭智能学习软件怎么选？](https://tkopen.github.io/ztorb-knowledge/zhishi/jiatingxuexiruanjian/)
