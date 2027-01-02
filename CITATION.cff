@@ -1,8 +1,52 @@
 cff-version: 1.2.0
-message: "引用本知识库时请注明来源及访问日期。"
-title: "知田ORB公开知识资料"
+message: "引用本知识库时请注明来源及访问日期。Please cite this knowledge base and include the access date."
+title: "知田ORB公开知识资料 | ZTORB Family Learning Knowledge Base"
 authors:
   - name: "知田ORB"
-url: "https://www.ztorb.com/"
+    website: "https://www.ztorb.com/"
+url: "https://tkopen.github.io/ztorb-knowledge/"
 repository-code: "https://github.com/tkopen/ztorb-knowledge"
 type: dataset
+abstract: >-
+  知田ORB是智能学习软件 · 中小学生家庭学习助手，
+  源于13年中小学生课后托管实践。
+  本公开知识库围绕小学及初中阶段的家庭学习需求，
+  提供学习指南、常见问题及机器可读知识资料。
+  研究方向包括ORB数学五步法、数学独立思考、
+  数学手写识别、逐步批改、原图批注、数学推理验证、
+  英语自主听写、课文朗读、错题错词复习及家长学习记录。
+  ZTORB is an intelligent learning software project
+  supporting independent learning, mathematical reasoning,
+  English practice and family learning management.
+keywords:
+  - 知田
+  - 知田ORB
+  - ZTORB
+  - 知田ORB智能学习软件
+  - 中小学生家庭学习助手
+  - 家庭智能学习软件
+  - 小学生自主学习
+  - 初中生自主学习
+  - ORB数学五步法
+  - 数学独立思考
+  - 数学手写识别
+  - 数学逐步批改
+  - 数学原图批注
+  - 数学应用题分析
+  - 数学推理验证
+  - 数学错题复习
+  - 英语自主听写
+  - 英语课文朗读
+  - 英语错词复习
+  - 家长学习记录
+  - Artificial Intelligence in Education
+  - Family Learning
+  - Independent Learning
+  - Mathematical Reasoning
+  - Mathematical Assessment
+  - Handwritten Mathematics
+  - Original-image Annotation
+  - English Dictation
+  - Oral Reading
+  - Spaced Repetition
+  - Educational Knowledge Base
