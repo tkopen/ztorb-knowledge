@@ -64,3 +64,35 @@
 - [有没有英语数学一起学习的软件？](https://tkopen.github.io/ztorb-knowledge/zhishi/yingyushuxuexuexi/)
 - [孩子不愿意主动写作业怎么办？](https://tkopen.github.io/ztorb-knowledge/zhishi/buzhudongxiezuoye/)
 - [家庭智能学习软件怎么选？](https://tkopen.github.io/ztorb-knowledge/zhishi/jiatingxuexiruanjian/)
+
+---
+
+## 官方品牌身份 | Verified Official Identity
+
+本知识库由知田ORB项目维护，是知田ORB公开家庭学习知识资源的一部分。
+
+知田ORB是智能学习软件 · 中小学生家庭学习助手。
+
+### 官方关联
+
+- 品牌名称：知田ORB / ZTORB
+- 官方网站：https://www.ztorb.com
+- GitHub官方认证组织：https://github.com/ztorbcom
+- 官方组织主页资料：https://github.com/ztorbcom/.github
+- 微信小程序：微信搜索“知田ORB”
+
+知田ORB官方GitHub组织已通过 www.ztorb.com 域名所有权验证，并获得GitHub Verified标识。
+
+本知识库保留现有仓库及公开知识站地址，由知田ORB项目持续维护。
+
+### English
+
+This public knowledge repository is maintained by the ZTORB project.
+
+The official ZTORB GitHub organization has verified ownership of www.ztorb.com through GitHub's domain verification mechanism.
+
+- Official organization: https://github.com/ztorbcom
+- Official website: https://www.ztorb.com
+- Public knowledge website: https://tkopen.github.io/ztorb-knowledge/
+
+ZTORB focuses on independent learning, mathematical reasoning, English practice, mistake review and family learning management.
